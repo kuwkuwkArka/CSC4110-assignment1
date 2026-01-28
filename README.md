@@ -1,5 +1,5 @@
-\# GitHub and git
+\# GitHub and git conflict
 
-Francisco Raka Farhan 
+Francisco Raka Farhan
 hm8104
 
