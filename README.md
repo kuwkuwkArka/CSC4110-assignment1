@@ -1,3 +1,5 @@
-Francisco Raka Farhan # GitHub and git
+\# GitHub and git
+
+Francisco Raka Farhan 
 hm8104
 
